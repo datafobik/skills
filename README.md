@@ -32,6 +32,7 @@ cp -r ~/skills/vendor/taste-skill/minimalist-skill .agents/skills/
 | `vendor/awesome-design-md/design-md-library` | [BiscuitCoder/awesome-design-md](https://github.com/BiscuitCoder/awesome-design-md) (VoltAgent) | MIT |
 | `vendor/gsap/*` (8 skill) | GreenSock / GSAP resmi skill'leri | MIT |
 | `vendor/impeccable/impeccable` | Impeccable | Apache 2.0 |
+| `vendor/emil/*` (23 skill) | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT |
 | `vendor/youtube-transcriber/youtube-transcriber` | MSApps ([msapps.mobi](https://msapps.mobi)) | MIT |
 
 `vendor/` altındaki skill'ler orijinal yazarlarına aittir. Güncel sürümler için kaynak repolara bakın.
