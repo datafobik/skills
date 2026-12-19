@@ -24,14 +24,18 @@ cp -r ~/skills/vendor/taste-skill/minimalist-skill .agents/skills/
 
 **Claude** — Ayarlar → Skills → yükle (.zip).
 
+## Otomatik güncelleme
+
+`emil`, `gsap` ve `impeccable` her pazartesi orijinal repolarından otomatik güncellenir (`.github/workflows/sync-vendor.yml`), ardından zip'ler yeniden üretilir. Elle çalıştırmak için: Actions → *Sync vendor skills* → Run workflow. `taste-skill`, `awesome-design-md` ve `youtube-transcriber` sabit sürümde tutulur.
+
 ## Krediler ve lisanslar
 
 | Skill | Kaynak | Lisans |
 |---|---|---|
 | `vendor/taste-skill/*` (13 skill) | [leonxlnx/taste-skill](https://github.com/leonxlnx/taste-skill) | MIT |
 | `vendor/awesome-design-md/design-md-library` | [BiscuitCoder/awesome-design-md](https://github.com/BiscuitCoder/awesome-design-md) (VoltAgent) | MIT |
-| `vendor/gsap/*` (8 skill) | GreenSock / GSAP resmi skill'leri | MIT |
-| `vendor/impeccable/impeccable` | Impeccable | Apache 2.0 |
+| `vendor/gsap/*` (8 skill) | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | MIT |
+| `vendor/impeccable/impeccable` | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Apache 2.0 |
 | `vendor/emil/*` (23 skill) | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT |
 | `vendor/youtube-transcriber/youtube-transcriber` | MSApps ([msapps.mobi](https://msapps.mobi)) | MIT |
 
